@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchNGN/.github/main/logo_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchNGN/.github/main/logo_light.png">
-  <img alt="ArchNGN" src="https://raw.githubusercontent.com/ArchNGN/.github/main/logo_light.png" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchNGN/.github/main/logo_light.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchNGN/.github/main/logo_dark.png">
+  <img alt="ArchNGN" src="https://raw.githubusercontent.com/ArchNGN/.github/main/logo_light.png" height="50">
 </picture>
 
 ### The control plane for solution architecture.
