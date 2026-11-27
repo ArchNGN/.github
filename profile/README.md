@@ -6,25 +6,25 @@
 
 ### The control plane for solution architecture.
 
-Know what’s designed, what’s deployed, and whether it meets your standards—traceable from design to delivery.
+Know what is designed, what is deployed, and whether it conforms to your standards, with a traceable record from design to delivery.
 
-Writing software has gotten dramatically faster, but maintaining architectural clarity, enforcing standards, and proving conformance still rely on manual effort and trust. **ArchNGN** bridges that gap by giving organisations a continuously up-to-date view of their technology estate and verifying that every design and change aligns with approved standards before it reaches production.
+AI coding tools and modern pipelines made shipping code faster, but architecture visibility, design review, and conformance assurance still depend on manual effort and stale diagrams. **ArchNGN** builds a continuously updated model of your estate from your repositories, cloud environments, and documentation, then verifies designs and changes against your approved standards before they reach production.
 
 ---
 
-### Why organisations choose ArchNGN
+### What ArchNGN does
 
-- Eliminate the gap between architecture diagrams and production reality without manual upkeep.
-- Help teams and AI coding tools build to your approved patterns from day one, catching architectural drift early rather than at cutover.
-- Maintain a clear, traceable record of conformance checks, findings, and accepted risks—ready whenever auditors or risk committees ask.
-- Works alongside the tools and workflows your teams already use, with read-only access you control and no migration required.
+- **Live estate visibility:** Keep an accurate view of applications, services, data stores, and dependencies across code and cloud without manual upkeep.
+- **Automated conformance checks:** Validate proposed designs and changes against your approved patterns and policies in CI pipelines and AI coding workflows, catching architectural drift before cutover.
+- **Verifiable audit trail:** Record every check, finding, and accepted risk against the exact standard it cites, ready for security reviews, audits, and risk committees.
+- **Read-only integration:** Connects to the repositories, cloud accounts, and pipelines your teams already run using read-only credentials you control, with no agents to install and no migration required.
 
 ### Built for teams who build, advise, and govern
 
-- Reduce design friction, prevent architectural drift, and ship with confidence.
-- Accelerate client discovery from weeks to days and scale your governance frameworks across engagements.
-- Produce verifiable assurance tied directly to your own policies and regulatory controls.
-- Validate what is actually running beyond the pitch deck and carry that clarity into post-merger integration.
+- **Engineering & architecture:** Give developers and coding agents live context on approved patterns and existing systems, prevent drift early, and ship conformant changes faster.
+- **Consultancies & advisory:** Compress current-state discovery from weeks to days across isolated client workspaces and scale repeatable governance frameworks across engagements.
+- **Risk, audit & regulated industries:** Tie findings directly to your internal standards and regulatory controls, backed by an auditable history of every review and waiver.
+- **M&A due diligence & integration:** Verify what is actually running in production beyond documentation, and carry that live model straight into post-merger integration.
 
 ---
 
@@ -32,6 +32,7 @@ Writing software has gotten dramatically faster, but maintaining architectural c
 
 - **Website:** [archngn.com](https://archngn.com)
 - **Explore the Platform:** [archngn.com/platform](https://archngn.com/platform)
+- **Docs:** [archngn.com/docs](https://archngn.com/docs)
 - **Trust & Security:** [archngn.com/trust](https://archngn.com/trust)
 - **Book a Demo:** [archngn.com/contact](https://archngn.com/contact)
 - **LinkedIn:** [linkedin.com/company/archngn](https://www.linkedin.com/company/archngn/)
